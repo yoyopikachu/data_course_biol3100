@@ -12,11 +12,9 @@ pagetitle: BIOL_3100
 </style>
 
 
-## [HOME](http://gzahn.github.io/) | [ABOUT ME](http://gzahn.github.io/about-me/) | [LAB](http://gzahn.github.io/lab/) | [RESEARCH](http://gzahn.github.io/pubs-and-pres/) | [TEACHING](http://gzahn.github.io/coursemap/) | [CV](http://gzahn.github.io/about-me/CV.pdf)
-
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "300px",echo=FALSE}
-knitr::include_graphics("../media/sticker.png")
+knitr::include_graphics("media/sticker.png")
 ```
 </div>
 
@@ -26,17 +24,17 @@ div.gray { background-color:#aabdaf; border-radius: 5px; padding: 20px;}
 <div class = "gray">
 
 
-# **Intro to Data Analysis**{#top}
+# **BIOL3100: Introduction to Data Analysis for Biologists**{#top}
 Utah Valley University - BIOL3100
+
+*This course and nearly all of its materials were designed and created by [Dr. Geoff Zahn](https://gzahn.github.io). The website, exercises, code examples and readings here are adapted from his original [Data Course](https://gzahn.github.io/data-course/).*
 
 
 ## Handy links:
 
-#### [Course Syllabus](https://gzahn.github.io/data-course/Syllabus.html){target="_blank"}
+#### Course [file repository](https://github.com/yoyopikachu/Data_Course_LASTNAME){target="_blank"}
 
-#### Course [file repository](https://github.com/gzahn/Data_Course){target="_blank"}
-
-#### [Exams GitHub Repository](https://github.com/gzahn/BIOL3100_Exams.git){target="_blank"} (Exams will be uploaded at the appropriate times)
+#### [Exams GitHub Repository](https://github.com/yoyopikachu/biol3100_exams){target="_blank"}
 
 #### [The philosophy of this course](http://gzahn.github.io/media/spocklogic.jpg)
 
@@ -61,7 +59,7 @@ div.blue { background-color:#a89d82; border-radius: 5px; padding: 20px;}
 ## The Command Line, File Paths, Git
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "250px",echo=FALSE}
-knitr::include_graphics("../media/git_2x.png")
+knitr::include_graphics("media/git_2x.png")
 ```
 </div>
 
@@ -75,8 +73,8 @@ knitr::include_graphics("../media/git_2x.png")
   - Read: [What is Git all about?](https://peerj.com/preprints/3159/)
   - Install Git, R, and R-Studio on your laptop (part of Assignment 1)
   - Be ready to explain what Git, R, and R-Studio are.
-  - Do [Assignment 1](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_1/Assignment_1.html){target="_blank"} and upload a link to your new GitHub account to Canvas.
-  - Take a look at [this document](https://gzahn.github.io/data-course/Repository/Code_Examples/iris_analysis.html){target="_blank"} to see where this class is going
+  - Do [Assignment 1](https://yoyopikachu.github.io/Data_Course_LASTNAME/Assignments/Assignment_1/Assignment_1.html){target="_blank"} and upload a link to your new GitHub account to Canvas.
+  - Take a look at [this document](https://yoyopikachu.github.io/data_course_biol3100/Repository/Code_Examples/iris_analysis.html){target="_blank"} to see where this class is going
   - Go through ALL the resources below. I put them here for a reason. Most are short web resources or videos (some that I made).
 
 **Resources**
@@ -98,7 +96,7 @@ knitr::include_graphics("../media/git_2x.png")
   - Make 10 more separate changes and commits to your README.md file and push each one to GitHub 
   - Close and open your command line terminal 10 times
   - Open your command line terminal and navigate to your new personal GitHub repository for this course (Data_Course_LASTNAME) / Navigate back to your desktop / From your Desktop (without using "cd") display the contents of Data_Course_LASTNAME/README.md onto your computer screen.
-  - Please view this short [video clip](https://gzahn.github.io/data-course/media/paint_the_fence.mp4){target="_blank"} from "Karate Kid" (Seriously)
+  - Please view this short [video clip](https://yoyopikachu.github.io/data_course_biol3100/media/paint_the_fence.mp4){target="_blank"} from "Karate Kid" (Seriously)
     + When I tell you to close and open your command line 10 times, it's not because I hate you.
     + It's because I, too, have had to learn this stuff from scratch
     + It's because I know that repetition is crucial to learning this, especially at the beginning
@@ -113,7 +111,7 @@ ___
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/file_tree.png")
+knitr::include_graphics("media/file_tree.png")
 ```
 </div>
 
@@ -124,16 +122,16 @@ knitr::include_graphics("../media/file_tree.png")
 
 **Assignments**
 
-  - [Assignment 2](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_2/Assignment_2.html){target="_blank"}
+  - [Assignment 2](https://yoyopikachu.github.io/Data_Course_LASTNAME/Assignments/Assignment_2/Assignment_2.html){target="_blank"}
 
 **Resources**
   
   - Intro to what RStudio is [video](https://youtu.be/cnQ-v1UUWyE){target="_blank"}
-  - [Paths and files in R](https://gzahn.github.io/data-course/Repository/Code_Examples/navigating_files.html){target="_blank"}
+  - [Paths and files in R](https://yoyopikachu.github.io/data_course_biol3100/Repository/Code_Examples/navigating_files.html){target="_blank"}
   
 **If you want to know more about the command-line**
 
-  - [Remedial Unix Shell](https://github.com/gzahn/Data_Course/blob/master/Readings/Further_Reading_for_Shell_Tricks.pdf){target="_blank"}
+  - [Remedial Unix Shell](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Readings/Further_Reading_for_Shell_Tricks.pdf){target="_blank"}
   - [Basic Unix Commands](https://www.unixtutorial.org/basic-unix-commands?print=pdf){target="_blank"}
   - [Very Useful Tutorial](https://www.learnenough.com/command-line-tutorial/basics#sec-introduction){target="_blank"}
   - On the [Value of](https://medium.com/@eytanadar/on-the-value-of-command-line-bullshittery-94dc19ec8c61#.4qt0dd22r){target="_blank"} Command-Line Bullshittery
@@ -147,7 +145,7 @@ knitr::include_graphics("../media/file_tree.png")
     + For-loops [video](https://youtu.be/aMmG4iXTBYk){target="_blank"} walkthrough in BASH
   - Bonus tips: 
     + BASH aliases [video](https://youtu.be/21LpBiQVDhM){target="_blank"}
-    + BASH alias [examples](https://gzahn.github.io/data-course/Repository/Code_Examples/handy_bash_aliases.txt){target="_blank"}
+    + BASH alias [examples](https://yoyopikachu.github.io/data_course_biol3100/Repository/Code_Examples/handy_bash_aliases.txt){target="_blank"}
 
 **Practice**
 
@@ -171,7 +169,7 @@ div.gray { background-color:#aabdaf; border-radius: 5px; padding: 20px;}
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/Rvariablesdata.jpg")
+knitr::include_graphics("media/Rvariablesdata.jpg")
 ```
 </div>
 
@@ -185,7 +183,7 @@ knitr::include_graphics("../media/Rvariablesdata.jpg")
 
   - Read [this chapter](https://www.datacamp.com/community/tutorials/r-packages-guide){target="_blank"} on what a "package" is in R
   - Read [this chapter](https://r4ds.had.co.nz/workflow-projects.html){target="_blank"} on R-Projects (We will **ALWAYS** work from within R-Projects from now on)
-  - Do [Assignment 3](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_3/Assignment_3.html){target="_blank"} (We will start this one together during class)
+  - Do [Assignment 3](https://yoyopikachu.github.io/Data_Course_LASTNAME/Assignments/Assignment_3/Assignment_3.html){target="_blank"} (We will start this one together during class)
   
 
 **Resources**
@@ -201,16 +199,16 @@ knitr::include_graphics("../media/Rvariablesdata.jpg")
 
 **Practice**
 
-  - [Vectors](https://github.com/gzahn/Data_Course/blob/master/Exercises/01_Vectors.pdf)
-  - [Factors](https://github.com/gzahn/Data_Course/blob/master/Exercises/07_Factors.pdf)
-  - [Characters](https://github.com/gzahn/Data_Course/blob/master/Exercises/04_Characters.pdf)
-  - [Regular Sequences](https://github.com/gzahn/Data_Course/blob/master/Exercises/02_Regular_Sequences.pdf)
-  - [Indexing](https://github.com/gzahn/Data_Course/blob/master/Exercises/03_Indexing.pdf)
-  - [Missing Values](https://github.com/gzahn/Data_Course/blob/master/Exercises/05_Missing_Values.pdf)
-  - [Loops in R](https://github.com/gzahn/Data_Course/blob/master/Exercises/08_Loops.pdf)
-  - [Logical Operations](https://github.com/gzahn/Data_Course/blob/master/Exercises/06_Logical_Operations.pdf){target="_blank"}
+  - [Vectors](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/01_Vectors.pdf)
+  - [Factors](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/07_Factors.pdf)
+  - [Characters](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/04_Characters.pdf)
+  - [Regular Sequences](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/02_Regular_Sequences.pdf)
+  - [Indexing](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/03_Indexing.pdf)
+  - [Missing Values](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/05_Missing_Values.pdf)
+  - [Loops in R](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/08_Loops.pdf)
+  - [Logical Operations](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/06_Logical_Operations.pdf){target="_blank"}
   - Find a **new** built-in data set in R. Use several methods to subset it over and over until you are an expert!
-  - [Out-of-order Code](https://github.com/gzahn/Data_Course/blob/master/Exercises/data_frame_subsets_out-of-order.R)
+  - [Out-of-order Code](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/data_frame_subsets_out-of-order.R)
 
 [Back to top of page](#top)
 
@@ -219,7 +217,7 @@ ___
   
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/ggplot_example.png")
+knitr::include_graphics("media/ggplot_example.png")
 ```
 </div>
   
@@ -241,7 +239,7 @@ div.blue { background-color:#a89d82; border-radius: 5px; padding: 20px;}
 **Assignments**
 
   - Read through the materials in the Resources section below
-  - Do [Assignment 4](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_4/Assignment_4.html){target="_blank"}
+  - Do [Assignment 4](https://yoyopikachu.github.io/Data_Course_LASTNAME/Assignments/Assignment_4/Assignment_4.html){target="_blank"}
   - #### **Exam 1** (Link at top of page)
 
 **Resources**
@@ -258,7 +256,7 @@ div.blue { background-color:#a89d82; border-radius: 5px; padding: 20px;}
 
 **Practice**
 
-  - [Out-of-order Plotting Code](https://github.com/gzahn/Data_Course/blob/master/Exercises/out-of-order_CO2_plot.R){target="_blank"}
+  - [Out-of-order Plotting Code](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/out-of-order_CO2_plot.R){target="_blank"}
   - ggplot [Shiny App](https://huygens.science.uva.nl/ggPlotteR/){target="_blank"} Lets you use GUI to see ggplot code.
   - Convert the following code expressions into "pipe format" to make them more readable:
   
@@ -288,8 +286,8 @@ knitr::include_graphics("./media/gganimate.gif")
 **Assignments**
 
 
-  - Assignment 5 - [Ugly plot contest!](https://gzahn.github.io/data-course/uglyplotcontest.html){target="_blank"}
-  - Prevent embarrassment... see how [NOT to make a chart](https://gzahn.github.io/data-course/embarrassment.html){target="_blank"}, except for the Ugly Plot Contest, of course, where you should try to upend good sense.
+  - Assignment 5 - [Ugly plot contest!](https://yoyopikachu.github.io/data_course_biol3100/uglyplotcontest.html){target="_blank"}
+  - Prevent embarrassment... see how [NOT to make a chart](https://yoyopikachu.github.io/data_course_biol3100/embarrassment.html){target="_blank"}, except for the Ugly Plot Contest, of course, where you should try to upend good sense.
   
 
 **Resources**
@@ -303,7 +301,7 @@ knitr::include_graphics("./media/gganimate.gif")
   
 **Practice**
 
-  - [ggplot Examples](https://github.com/gzahn/Data_Course/blob/master/Code_Examples/ggplot_intro.R){target="_blank"}
+  - [ggplot Examples](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Code_Examples/ggplot_intro.R){target="_blank"}
 
   
 [Back to top of page](#top)
@@ -321,7 +319,7 @@ div.gray { background-color:#aabdaf; border-radius: 5px; padding: 20px;}
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/sepalwidth.jpg")
+knitr::include_graphics("media/sepalwidth.jpg")
 ```
 </div>
 
@@ -332,8 +330,8 @@ knitr::include_graphics("../media/sepalwidth.jpg")
 
 **Assignments**
 
-  - Read this paper: [Tidy Data](https://github.com/gzahn/Data_Course/blob/master/Readings/tidy-data_Wickham.pdf){target="_blank"}
-  - [Assignment 6](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_6/Assignment_6.html){target="_blank"}
+  - Read this paper: [Tidy Data](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Readings/tidy-data_Wickham.pdf){target="_blank"}
+  - [Assignment 6](https://yoyopikachu.github.io/Data_Course_LASTNAME/Assignments/Assignment_6/Assignment_6.html){target="_blank"}
   
   
 **Resources**
@@ -344,8 +342,8 @@ knitr::include_graphics("../media/sepalwidth.jpg")
 
 **Practice**
 
-  - [Out-of-order Code](https://gzahn.github.io/data-course/Repository/Exercises/out-of-order_CO2_plot.R){target="_blank"}
-  - [Out-of-order Code2](https://gzahn.github.io/data-course/Repository/Exercises/out-of-order_grading_code.R){target="_blank"}
+  - [Out-of-order Code](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/out-of-order_CO2_plot.R){target="_blank"}
+  - [Out-of-order Code2](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/out-of-order_grading_code.R){target="_blank"}
 
 [Back to top of page](#top)
 
@@ -355,7 +353,7 @@ ___
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/real_world_data.jpg")
+knitr::include_graphics("media/real_world_data.jpg")
 ```
 </div>
 
@@ -366,9 +364,9 @@ knitr::include_graphics("../media/real_world_data.jpg")
 
 **Assignments**
 
-  - Read [This Handout](https://gzahn.github.io/data-course/Readings/Excel_Advice_Handout.pdf)
-  - Read [This Paper](https://gzahn.github.io/data-course/Readings/Broman_and_Woo_2017_Data_organization_in_spreadsheets.pdf)
-  - [Assignment 7](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_7/Assignment_7.html){target="_blank"}
+  - Read [This Handout](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Readings/Excel_Advice_Handout.pdf)
+  - Read [This Paper](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Readings/Broman_and_Woo_2017_Data_organization_in_spreadsheets.pdf)
+  - [Assignment 7](https://yoyopikachu.github.io/Data_Course_LASTNAME/Assignments/Assignment_7/Assignment_7.html){target="_blank"}
   - Be prepared to discuss your data set for your final project  
   
   
@@ -387,8 +385,8 @@ knitr::include_graphics("../media/real_world_data.jpg")
 **Practice**
 
   - Download [this spreadsheet](https://github.com/gzahn/Tidy_Data_Workshop/raw/master/Worst%20Data%20Storage%20Ever.xlsx){target="_blank"}. See if you figure out all the things wrong with it.
-  - [Error Sleuth Practice](https://gzahn.github.io/data-course/Repository/Exercises/error_sleuth_pt1.R){target="_blank"}
-  - [Data Entry Case Study](https://gzahn.github.io/data-course/Repository/Exercises/Data_Entry_Case_Study.txt){target="_blank"}
+  - [Error Sleuth Practice](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/error_sleuth_pt1.R){target="_blank"}
+  - [Data Entry Case Study](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/Data_Entry_Case_Study.txt){target="_blank"}
   
 [Back to top of page](#top)
 
@@ -405,7 +403,7 @@ div.blue { background-color:#a89d82; border-radius: 5px; padding: 20px;}
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/function.png")
+knitr::include_graphics("media/function.png")
 ```
 </div>
 
@@ -431,7 +429,7 @@ knitr::include_graphics("../media/function.png")
 
   - Write a function that returns the min, max, and mean of any set of real numbers
   - Write a function that takes a data frame and returns a new data frame with one **random** column removed
-  - Fix my out-of-order [code](https://gzahn.github.io/data-course/Repository/Exercises/out_of_order_function.R){target="_blank"} for a summarizing function
+  - Fix my out-of-order [code](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/out_of_order_function.R){target="_blank"} for a summarizing function
   - Write a function that takes a data frame... if there are more than 3 columns, your function should return the column names as-is; if there are 3 or fewer columns, your function should return the column names in **reverse order.**
   - Write a **useful** function that you might want to use in the future (your choice)
   - Put all of these functions into a new R script and save it in **your** main data course repository
@@ -455,7 +453,7 @@ div.gray { background-color:#aabdaf; border-radius: 5px; padding: 20px;}
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/model1.png")
+knitr::include_graphics("media/model1.png")
 ```
 </div>
 
@@ -465,10 +463,6 @@ knitr::include_graphics("../media/model1.png")
 **Topics**
 
   - Building and Testing Models
-
-**Assignments**
-
-  - [Assignment 8](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_8/Assignment_8.html){target="_blank"}
 
 **Resources**
 
@@ -483,14 +477,14 @@ knitr::include_graphics("../media/model1.png")
 
 **Practice**
 
-  - [Building Models Example](https://github.com/gzahn/Data_Course/blob/master/Code_Examples/building_basic_models.R)
-  - [Intro to Hypothesis Testing](https://github.com/gzahn/Data_Course/blob/master/Code_Examples/hyp_testing_intro.R)
-  - [Cross-Validation and Logistic Regression](https://github.com/gzahn/Data_Course/blob/master/Code_Examples/simple_regression.R)
+  - [Building Models Example](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Code_Examples/building_basic_models.R)
+  - [Intro to Hypothesis Testing](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Code_Examples/hyp_testing_intro.R)
+  - [Cross-Validation and Logistic Regression](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Code_Examples/simple_regression.R)
   
   
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/logistic.jpg")
+knitr::include_graphics("media/logistic.jpg")
 ```
 </div>
 
@@ -530,7 +524,7 @@ ___
  
 **Practice**
 
-  - Go through the R script [more_models.R](https://gzahn.github.io/data-course/Repository/Exercises/more_models.R){target="_blank"}
+  - Go through the R script [more_models.R](https://github.com/yoyopikachu/Data_Course_LASTNAME/blob/main/Exercises/more_models.R){target="_blank"}
     + Follow along with my analyses of the first two data sets
     + Complete an analysis of the third data set
 
@@ -551,7 +545,7 @@ div.blue { background-color:#a89d82; border-radius: 5px; padding: 20px;}
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/rmd.png")
+knitr::include_graphics("media/rmd.png")
 ```
 </div>
 
@@ -562,20 +556,20 @@ knitr::include_graphics("../media/rmd.png")
 
 **Assignments**
 
-  - [Assignment 9](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_9/Assignment_9.html){target="_blank"}
+  - - [Assignment 8](https://yoyopikachu.github.io/Data_Course_LASTNAME/Assignments/Assignment_8/Assignment_8.html){target="_blank"} (Draft of final code)
 
 **Resources**
 
   - [Intro to R Markdown](https://github.com/cbwall/Intro-to-Rmarkdown){target="_blank"}
   - [Markdown Live Preview Generator](https://dillinger.io/){target="_blank"}
   - Expert-Level [Markdown Project](https://github.com/cbwall/Coral-isotopes-across-space-and-time){target="_blank"}
-  - Example data analysis [webpage](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_9/example.html){target="_blank"}
+  - Example data analysis [webpage](https://yoyopikachu.github.io/Data_Course_LASTNAME/Assignments/Assignment_9/example.html){target="_blank"}
 
 **Practice**
 
   - Using the resources above, generate a markdown document that analyzes the "iris" data set and push it to a new GitHub repository named Iris_Markdown
   - Play with options and code to create a document that looks good and presents your analysis and results clearly
-  - This is similar to Assignment_9, but I'm asking for a brand new "Iris_Markdown" repository that is a self-contained report of Iris analyses
+  - This is similar to Assignment_8, but I'm asking for a brand new "Iris_Markdown" repository that is a self-contained report of Iris analyses
 
 [Back to top of page](#top)
 
@@ -583,7 +577,7 @@ ___
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/jennybryan.jpeg")
+knitr::include_graphics("media/jennybryan.jpeg")
 ```
 </div>
 
@@ -594,7 +588,7 @@ knitr::include_graphics("../media/jennybryan.jpeg")
 
 **Assignments**
 
-  - Peer evaluation of Assignment 9 HTML reports (Organization, Portability, Accuracy, Understandablity)
+  - Peer evaluation of Assignment 8 HTML reports (Organization, Portability, Accuracy, Understandablity)
   - #### **Exam 3** (Link at top of page)
 
 **Resources**
@@ -602,7 +596,7 @@ knitr::include_graphics("../media/jennybryan.jpeg")
   - Recorded lesson [video](https://youtu.be/EpgfmrZp2-E){target="_blank"} (Part 1)
   - [Project-oriented Workflows](https://www.tidyverse.org/blog/2017/12/workflow-vs-script/){target="_blank"}
   - [Reproducible, Portable, Self-Contained](https://ptds2018.netlify.com/tutorials/workflow/){target="_blank"}
-  - [Proper Project Organization Example](https://github.com/gzahn/Data_Course/tree/master/Code_Examples/Example_Project){target="_blank"}
+  - [Proper Project Organization Example](https://github.com/yoyopikachu/Data_Course_LASTNAME/tree/main/Code_Examples/Example_Project){target="_blank"}
   - [Another, More Detailed Example](https://www.britishecologicalsociety.org/wp-content/uploads/2017/12/guide-to-reproducible-code.pdf){target="_blank"}
   - [Project organization part 1](https://www.youtube.com/watch?v=dSHGfoHTTko){target="_blank"} video
   - [Project organization part 2](https://www.youtube.com/watch?v=1ntfdvkQZFg){target="_blank"} video
@@ -628,7 +622,7 @@ div.gray { background-color:#aabdaf; border-radius: 5px; padding: 20px;}
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/aliens.jpg")
+knitr::include_graphics("media/aliens.jpg")
 ```
 </div>
 
@@ -657,7 +651,7 @@ ___
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/404.PNG")
+knitr::include_graphics("media/404.PNG")
 ```
 </div>
 
@@ -670,13 +664,13 @@ knitr::include_graphics("../media/404.PNG")
 
   - Work on Final Project
   - Create a GitHub Personal Website
-  - Upload a brief CV and the updated (improved) html of Assignment 9 to your new website
+  - Upload a brief CV and the updated (improved) html of Assignment 8 to your new website
 
 **Resources**
 
   - Recorded lesson [video](){target="_blank"} (Recorded during class and posted after)
   - [GitHub Pages](https://pages.github.com/){target="_blank"}
-  - Here's the [GitHub repository for this course website](https://github.com/gzahn/gzahn.github.io/){target="_blank"}
+  - Here's the [GitHub repository for this course website](https://github.com/yoyopikachu/data_course_biol3100){target="_blank"}
   - Rmarkdown to web page walkthrough [video](https://www.youtube.com/watch?v=2-8-L1ltdx0){target="_blank"}
   - Reproducible workflow [video](https://youtu.be/s3JldKoA0zw){target="_blank"}
 
@@ -695,7 +689,7 @@ ___
 
 <div style= "float:right;position: relative;top:10px">
 ```{r, out.width = "350px",echo=FALSE}
-knitr::include_graphics("../media/final.png")
+knitr::include_graphics("media/final.png")
 ```
 </div>
 
@@ -707,7 +701,7 @@ knitr::include_graphics("../media/final.png")
 **Assignments**
 
   - Work on Final Project
-  - [Assignment 10](https://gzahn.github.io/data-course/Repository/Assignments/Assignment_10/Assignment_10.html){target="_blank"} (Draft of final code)
+  - [Assignment 9](https://yoyopikachu.github.io/Data_Course_LASTNAME/Assignments/Assignment_9/Assignment_9.html){target="_blank"} (Draft of final code)
 
 
 [Back to top of page](#top)
